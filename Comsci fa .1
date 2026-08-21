@@ -1,0 +1,20 @@
+print("-----FIND OUT YOUR  ZODIAC-----")
+print()
+birth_Year = int(input("Enter your year of birth: "))#input the data into variable 'bith_Year'
+
+
+if birth_Year > 1900:
+    def get_Zodiac(Year):
+        return (Year - 4) % 12
+
+    result = get_Zodiac(birth_Year)
+    print(f"The number of your zodiac is: {result}")
+
+    zodiac_List = ["Rat", "Ox" , "Tiger", "Rabbit","Dragon","Snake", "Horse", "Goat","Monkey","Rooster", "Dog", "Pig"]
+    for i in range(0,12):
+        if (birth_Year -4) % 12 == i:
+            print(f"Your Zodiac is the {zodiac_List[i]}")#outputs user's zodiac
+
+
+else:
+    print("Invalid input,Enter another")#ensures that only years ranging from 1900 and above are accepted
